@@ -1,0 +1,373 @@
+<!--
+  HTML Email Templates Reference
+  Each template below is a complete, production-ready example.
+  Copy the full skeleton from SKILL.md and insert these content blocks.
+-->
+
+<!-- ============================================================
+     TEMPLATE: WELCOME EMAIL
+     ============================================================ -->
+<!--
+  Insert inside the inner 600px table from the skeleton.
+  Preheader: "Welcome aboard! Here's how to get started in under 2 minutes."
+-->
+
+<!-- Logo Header -->
+<tr>
+  <td style="padding:24px; text-align:center; background-color:#ffffff;">
+    <img src="https://example.com/logo.png" width="140" height="40" alt="Acme" style="display:inline-block; border:0;">
+  </td>
+</tr>
+
+<!-- Hero Section -->
+<tr>
+  <td style="padding:32px 24px 16px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <h1 style="margin:0 0 16px 0; font-size:28px; line-height:34px; color:#1a1a2e; font-weight:bold;" class="dark-text">
+      Welcome, {{FIRST_NAME}}!
+    </h1>
+    <p style="margin:0 0 24px 0; font-size:16px; line-height:24px; color:#4b5563;" class="dark-text-secondary">
+      Your account is ready. Here are three things you can do right now to get the most out of Acme.
+    </p>
+  </td>
+</tr>
+
+<!-- Quick-Start Steps -->
+<tr>
+  <td style="padding:0 24px 16px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+      <tr>
+        <td width="40" valign="top" style="padding-right:12px;">
+          <div style="width:32px; height:32px; border-radius:50%; background-color:#3b82f6; color:#ffffff; font-size:16px; font-weight:bold; line-height:32px; text-align:center;">1</div>
+        </td>
+        <td style="padding-bottom:16px; font-size:15px; line-height:22px; color:#4b5563;" class="dark-text-secondary">
+          <strong style="color:#1a1a2e;" class="dark-text">Complete your profile</strong><br>
+          Add your photo and bio so teammates can find you.
+        </td>
+      </tr>
+      <tr>
+        <td width="40" valign="top" style="padding-right:12px;">
+          <div style="width:32px; height:32px; border-radius:50%; background-color:#3b82f6; color:#ffffff; font-size:16px; font-weight:bold; line-height:32px; text-align:center;">2</div>
+        </td>
+        <td style="padding-bottom:16px; font-size:15px; line-height:22px; color:#4b5563;" class="dark-text-secondary">
+          <strong style="color:#1a1a2e;" class="dark-text">Create your first project</strong><br>
+          Start from a template or build from scratch.
+        </td>
+      </tr>
+      <tr>
+        <td width="40" valign="top" style="padding-right:12px;">
+          <div style="width:32px; height:32px; border-radius:50%; background-color:#3b82f6; color:#ffffff; font-size:16px; font-weight:bold; line-height:32px; text-align:center;">3</div>
+        </td>
+        <td style="font-size:15px; line-height:22px; color:#4b5563;" class="dark-text-secondary">
+          <strong style="color:#1a1a2e;" class="dark-text">Invite your team</strong><br>
+          Collaborate in real-time with up to 10 members on the free plan.
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- Primary CTA -->
+<tr>
+  <td style="padding:8px 24px 32px 24px; background-color:#ffffff;" align="center">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td style="border-radius:6px; background-color:#3b82f6;" align="center">
+          <!--[if mso]>
+          <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{DASHBOARD_URL}}" style="height:48px; v-text-anchor:middle; width:220px;" arcsize="13%" strokecolor="#3b82f6" fillcolor="#3b82f6">
+            <w:anchorlock/>
+            <center style="color:#ffffff; font-family:Arial,sans-serif; font-size:16px; font-weight:bold;">Get Started</center>
+          </v:roundrect>
+          <![endif]-->
+          <!--[if !mso]><!-->
+          <a href="{{DASHBOARD_URL}}" style="display:inline-block; background-color:#3b82f6; color:#ffffff; font-family:Arial,sans-serif; font-size:16px; font-weight:bold; text-align:center; text-decoration:none; padding:14px 32px; border-radius:6px;">Get Started</a>
+          <!--<![endif]-->
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+
+<!-- ============================================================
+     TEMPLATE: PASSWORD RESET
+     ============================================================ -->
+<!--
+  Preheader: "Reset your password. This link expires in 60 minutes."
+-->
+
+<!-- Logo Header -->
+<tr>
+  <td style="padding:24px; text-align:center; background-color:#ffffff;">
+    <img src="https://example.com/logo.png" width="140" height="40" alt="Acme" style="display:inline-block; border:0;">
+  </td>
+</tr>
+
+<!-- Content -->
+<tr>
+  <td style="padding:32px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <h1 style="margin:0 0 16px 0; font-size:24px; line-height:30px; color:#1a1a2e; font-weight:bold;" class="dark-text">
+      Reset your password
+    </h1>
+    <p style="margin:0 0 24px 0; font-size:16px; line-height:24px; color:#4b5563;" class="dark-text-secondary">
+      We received a request to reset the password for the account associated with {{EMAIL}}. Click the button below to choose a new password.
+    </p>
+    <p style="margin:0 0 24px 0; font-size:14px; line-height:20px; color:#ef4444; font-weight:bold;">
+      This link expires in 60 minutes.
+    </p>
+  </td>
+</tr>
+
+<!-- CTA -->
+<tr>
+  <td style="padding:0 24px 16px 24px; background-color:#ffffff;" align="center">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td style="border-radius:6px; background-color:#3b82f6;" align="center">
+          <!--[if mso]>
+          <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="{{RESET_URL}}" style="height:48px; v-text-anchor:middle; width:240px;" arcsize="13%" strokecolor="#3b82f6" fillcolor="#3b82f6">
+            <w:anchorlock/>
+            <center style="color:#ffffff; font-family:Arial,sans-serif; font-size:16px; font-weight:bold;">Reset Password</center>
+          </v:roundrect>
+          <![endif]-->
+          <!--[if !mso]><!-->
+          <a href="{{RESET_URL}}" style="display:inline-block; background-color:#3b82f6; color:#ffffff; font-family:Arial,sans-serif; font-size:16px; font-weight:bold; text-align:center; text-decoration:none; padding:14px 32px; border-radius:6px;">Reset Password</a>
+          <!--<![endif]-->
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- Fallback URL -->
+<tr>
+  <td style="padding:0 24px 32px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <p style="margin:0 0 8px 0; font-size:13px; line-height:18px; color:#9ca3af;" class="dark-text-secondary">
+      If the button doesn't work, copy and paste this link into your browser:
+    </p>
+    <p style="margin:0; font-size:13px; line-height:18px; color:#3b82f6; word-break:break-all;">
+      <a href="{{RESET_URL}}" style="color:#3b82f6; text-decoration:underline;">{{RESET_URL}}</a>
+    </p>
+    <p style="margin:16px 0 0 0; font-size:13px; line-height:18px; color:#9ca3af;" class="dark-text-secondary">
+      If you didn't request a password reset, you can safely ignore this email. Your password will not be changed.
+    </p>
+  </td>
+</tr>
+
+
+<!-- ============================================================
+     TEMPLATE: INVOICE / RECEIPT
+     ============================================================ -->
+<!--
+  Preheader: "Receipt for your purchase — Order #{{ORDER_ID}}"
+-->
+
+<!-- Logo + Receipt Header -->
+<tr>
+  <td style="padding:24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+      <tr>
+        <td valign="middle">
+          <img src="https://example.com/logo.png" width="120" height="34" alt="Acme" style="display:block; border:0;">
+        </td>
+        <td align="right" valign="middle" style="font-size:14px; color:#6b7280;" class="dark-text-secondary">
+          Receipt #{{ORDER_ID}}<br>
+          {{ORDER_DATE}}
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- Greeting -->
+<tr>
+  <td style="padding:16px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <p style="margin:0; font-size:16px; line-height:24px; color:#1a1a2e;" class="dark-text">
+      Hi {{FIRST_NAME}}, thanks for your purchase. Here's your receipt.
+    </p>
+  </td>
+</tr>
+
+<!-- Line Items Table -->
+<tr>
+  <td style="padding:16px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="border-collapse:collapse;">
+      <!-- Table Header -->
+      <tr>
+        <td style="padding:8px 0; border-bottom:2px solid #e5e7eb; font-size:12px; font-weight:bold; color:#6b7280; text-transform:uppercase;" class="dark-text-secondary">Item</td>
+        <td style="padding:8px 0; border-bottom:2px solid #e5e7eb; font-size:12px; font-weight:bold; color:#6b7280; text-transform:uppercase; text-align:center;" class="dark-text-secondary">Qty</td>
+        <td style="padding:8px 0; border-bottom:2px solid #e5e7eb; font-size:12px; font-weight:bold; color:#6b7280; text-transform:uppercase; text-align:right;" class="dark-text-secondary">Price</td>
+        <td style="padding:8px 0; border-bottom:2px solid #e5e7eb; font-size:12px; font-weight:bold; color:#6b7280; text-transform:uppercase; text-align:right;" class="dark-text-secondary">Total</td>
+      </tr>
+      <!-- Line Item 1 -->
+      <tr>
+        <td style="padding:12px 0; border-bottom:1px solid #f3f4f6; font-size:14px; color:#1a1a2e;" class="dark-text">Pro Plan (Annual)</td>
+        <td style="padding:12px 0; border-bottom:1px solid #f3f4f6; font-size:14px; color:#1a1a2e; text-align:center;" class="dark-text">1</td>
+        <td style="padding:12px 0; border-bottom:1px solid #f3f4f6; font-size:14px; color:#1a1a2e; text-align:right;" class="dark-text">$192.00</td>
+        <td style="padding:12px 0; border-bottom:1px solid #f3f4f6; font-size:14px; color:#1a1a2e; text-align:right;" class="dark-text">$192.00</td>
+      </tr>
+      <!-- Summary -->
+      <tr>
+        <td colspan="3" style="padding:12px 0 4px 0; font-size:14px; color:#6b7280; text-align:right;" class="dark-text-secondary">Subtotal</td>
+        <td style="padding:12px 0 4px 0; font-size:14px; color:#1a1a2e; text-align:right;" class="dark-text">$192.00</td>
+      </tr>
+      <tr>
+        <td colspan="3" style="padding:4px 0; font-size:14px; color:#6b7280; text-align:right;" class="dark-text-secondary">Tax (8%)</td>
+        <td style="padding:4px 0; font-size:14px; color:#1a1a2e; text-align:right;" class="dark-text">$15.36</td>
+      </tr>
+      <tr>
+        <td colspan="3" style="padding:8px 0; border-top:2px solid #1a1a2e; font-size:16px; font-weight:bold; color:#1a1a2e; text-align:right;" class="dark-text">Total</td>
+        <td style="padding:8px 0; border-top:2px solid #1a1a2e; font-size:16px; font-weight:bold; color:#1a1a2e; text-align:right;" class="dark-text">$207.36</td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- Payment Method -->
+<tr>
+  <td style="padding:16px 24px 32px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <p style="margin:0 0 16px 0; font-size:14px; line-height:20px; color:#6b7280;" class="dark-text-secondary">
+      Paid with Visa ending in 4242
+    </p>
+    <a href="{{DOWNLOAD_PDF_URL}}" style="color:#3b82f6; font-size:14px; text-decoration:underline;">Download PDF receipt</a>
+  </td>
+</tr>
+
+
+<!-- ============================================================
+     TEMPLATE: ABANDONED CART
+     ============================================================ -->
+<!--
+  Preheader: "You left something behind — your cart is waiting."
+-->
+
+<!-- Logo Header -->
+<tr>
+  <td style="padding:24px; text-align:center; background-color:#ffffff;">
+    <img src="https://example.com/logo.png" width="140" height="40" alt="Acme Store" style="display:inline-block; border:0;">
+  </td>
+</tr>
+
+<!-- Message -->
+<tr>
+  <td style="padding:24px 24px 16px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <h1 style="margin:0 0 12px 0; font-size:24px; line-height:30px; color:#1a1a2e; font-weight:bold;" class="dark-text">
+      Your cart is waiting
+    </h1>
+    <p style="margin:0 0 24px 0; font-size:16px; line-height:24px; color:#4b5563;" class="dark-text-secondary">
+      You left a few items behind. They're saved and ready whenever you are.
+    </p>
+  </td>
+</tr>
+
+<!-- Cart Item -->
+<tr>
+  <td style="padding:0 24px 16px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="border:1px solid #e5e7eb; border-radius:8px;">
+      <tr>
+        <td width="120" style="padding:12px;">
+          <img src="https://example.com/product-1.jpg" width="96" height="96" alt="Wireless Headphones" style="display:block; border:0; border-radius:4px;">
+        </td>
+        <td style="padding:12px; vertical-align:middle; font-family:Arial,sans-serif;">
+          <p style="margin:0 0 4px 0; font-size:16px; font-weight:bold; color:#1a1a2e;" class="dark-text">Wireless Headphones</p>
+          <p style="margin:0 0 4px 0; font-size:14px; color:#6b7280;" class="dark-text-secondary">Color: Matte Black</p>
+          <p style="margin:0; font-size:16px; font-weight:bold; color:#1a1a2e;" class="dark-text">$79.99</p>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- CTA -->
+<tr>
+  <td style="padding:8px 24px 32px 24px; background-color:#ffffff;" align="center">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td style="border-radius:6px; background-color:#3b82f6;" align="center">
+          <a href="{{CART_URL}}" style="display:inline-block; background-color:#3b82f6; color:#ffffff; font-family:Arial,sans-serif; font-size:16px; font-weight:bold; text-align:center; text-decoration:none; padding:14px 32px; border-radius:6px;">Complete Your Purchase</a>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- Support -->
+<tr>
+  <td style="padding:0 24px 24px 24px; background-color:#ffffff; font-family:Arial,sans-serif; text-align:center;">
+    <p style="margin:0; font-size:14px; line-height:20px; color:#6b7280;" class="dark-text-secondary">
+      Need help? <a href="{{SUPPORT_URL}}" style="color:#3b82f6; text-decoration:underline;">Contact our support team</a>
+    </p>
+  </td>
+</tr>
+
+
+<!-- ============================================================
+     TEMPLATE: EVENT INVITATION
+     ============================================================ -->
+<!--
+  Preheader: "You're invited: {{EVENT_NAME}} on {{EVENT_DATE}}"
+-->
+
+<!-- Logo Header -->
+<tr>
+  <td style="padding:24px; text-align:center; background-color:#ffffff;">
+    <img src="https://example.com/logo.png" width="140" height="40" alt="Acme Events" style="display:inline-block; border:0;">
+  </td>
+</tr>
+
+<!-- Hero Image -->
+<tr>
+  <td style="background-color:#ffffff;">
+    <img src="https://example.com/event-hero.jpg" width="600" height="250" alt="Annual Developer Conference stage" style="display:block; width:100%; max-width:600px; height:auto; border:0;" class="fluid-img">
+  </td>
+</tr>
+
+<!-- Event Details -->
+<tr>
+  <td style="padding:32px 24px 16px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <h1 style="margin:0 0 8px 0; font-size:26px; line-height:32px; color:#1a1a2e; font-weight:bold;" class="dark-text">
+      {{EVENT_NAME}}
+    </h1>
+    <p style="margin:0 0 24px 0; font-size:14px; line-height:20px; color:#3b82f6; font-weight:bold; text-transform:uppercase; letter-spacing:0.5px;">
+      You're Invited
+    </p>
+  </td>
+</tr>
+
+<!-- Date / Time / Location -->
+<tr>
+  <td style="padding:0 24px 24px 24px; background-color:#ffffff; font-family:Arial,sans-serif;">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+      <tr>
+        <td width="24" valign="top" style="padding-right:8px; padding-bottom:12px; font-size:16px;">&#128197;</td>
+        <td style="padding-bottom:12px; font-size:15px; line-height:22px; color:#1a1a2e;" class="dark-text">
+          <strong>{{EVENT_DATE}}</strong><br>
+          <span style="color:#6b7280;" class="dark-text-secondary">{{EVENT_TIME}} ({{TIMEZONE}})</span>
+        </td>
+      </tr>
+      <tr>
+        <td width="24" valign="top" style="padding-right:8px; font-size:16px;">&#128205;</td>
+        <td style="font-size:15px; line-height:22px; color:#1a1a2e;" class="dark-text">
+          <strong>{{VENUE_NAME}}</strong><br>
+          <span style="color:#6b7280;" class="dark-text-secondary">{{VENUE_ADDRESS}}</span>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
+
+<!-- Calendar + RSVP CTAs -->
+<tr>
+  <td style="padding:0 24px 32px 24px; background-color:#ffffff;" align="center">
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+      <tr>
+        <td style="border-radius:6px; background-color:#3b82f6; padding-right:8px;" align="center">
+          <a href="{{RSVP_URL}}" style="display:inline-block; background-color:#3b82f6; color:#ffffff; font-family:Arial,sans-serif; font-size:16px; font-weight:bold; text-align:center; text-decoration:none; padding:14px 24px; border-radius:6px;">RSVP Now</a>
+        </td>
+        <td width="12"></td>
+        <td style="border-radius:6px; border:2px solid #3b82f6;" align="center">
+          <a href="{{CALENDAR_URL}}" style="display:inline-block; color:#3b82f6; font-family:Arial,sans-serif; font-size:14px; font-weight:bold; text-align:center; text-decoration:none; padding:12px 20px; border-radius:6px;">Add to Calendar</a>
+        </td>
+      </tr>
+    </table>
+  </td>
+</tr>
